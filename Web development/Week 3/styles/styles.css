@@ -1,0 +1,21 @@
+p {
+    background-color: antiquewhite;
+    color: brown;
+}
+
+#main-content {
+    background-color: azure;
+    font-weight: lighter;
+    text-transform: uppercase;
+}
+
+
+.section-text {
+font-size: x-small;
+color: blue;
+text-align: right;
+}
+
+
+
+

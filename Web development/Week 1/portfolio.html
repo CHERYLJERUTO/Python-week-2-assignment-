@@ -1,0 +1,182 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Your Name — Portfolio</title>
+  <meta name="description" content="Personal portfolio showcasing projects, skills and contact details.">
+
+  <!-- Basic, unobtrusive styling to demo layout (replace with your own CSS) -->
+  <style>
+    :root{
+      --bg:#f7f7fb; --card:#fff; --accent:#0ea5a4; --muted:#666;
+      --radius:12px; --gap:1.25rem; --maxw:1100px;
+      --ff:system-ui,Segoe UI,Roboto,"Helvetica Neue",Arial;
+    }
+    *{box-sizing:border-box}
+    html,body{height:100%}
+    body{
+      margin:0; font-family:var(--ff); background:var(--bg); color:#111;
+      line-height:1.5; -webkit-font-smoothing:antialiased;
+    }
+    .container{max-width:var(--maxw); margin:0 auto; padding:2rem}
+
+    header{display:flex;align-items:center;justify-content:space-between;gap:1rem}
+    .brand{display:flex;gap:.75rem;align-items:center}
+    .logo{width:48px;height:48px;border-radius:10px;background:linear-gradient(135deg,var(--accent),#5eead4);display:flex;align-items:center;justify-content:center;color:white;font-weight:700}
+    nav ul{display:flex;gap:1rem;list-style:none;padding:0;margin:0}
+    a{color:inherit;text-decoration:none}
+
+    .hero{display:grid;grid-template-columns:1fr 360px;gap:2rem;align-items:center;margin-top:2rem}
+    .hero .intro h1{margin:.25rem 0;font-size:2rem}
+    .card{background:var(--card);border-radius:var(--radius);padding:1.25rem;box-shadow:0 6px 18px rgba(20,20,40,.06)}
+
+    main section{margin-top:var(--gap)}
+    .projects{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:1rem}
+    .project{padding:1rem;border-radius:10px;background:linear-gradient(180deg,rgba(14,165,164,.04),transparent)}
+
+    .skills ul{display:flex;flex-wrap:wrap;gap:.5rem;list-style:none;padding:0;margin:0}
+    .skills li{background:#eef6f5;padding:.4rem .6rem;border-radius:999px;font-size:.95rem}
+
+    footer{margin-top:2rem;padding:1rem 0;text-align:center;color:var(--muted)}
+
+    /* responsive */
+    @media (max-width:880px){
+      .hero{grid-template-columns:1fr}
+      nav ul{display:none}
+    }
+
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header role="banner">
+      <div class="brand">
+        <div class="logo" aria-hidden="true">CJ</div>
+        <div>
+          <div style="font-weight:700">Your Name</div>
+          <div style="font-size:.9rem;color:var(--muted)">Frontend developer • Designer • Pharmacist</div>
+        </div>
+      </div>
+
+      <nav role="navigation" aria-label="Main navigation">
+        <ul>
+          <li><a href="#about">About</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#skills">Skills</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <main role="main">
+      <!-- HERO / INTRO -->
+      <section class="hero" aria-labelledby="intro-title">
+        <div class="intro">
+          <p style="color:var(--muted);margin:0">Hello, I'm</p>
+          <h1 id="intro-title">Your Full Name</h1>
+          <p class="card" style="margin-top:1rem">A short 1–2 line summary about you — what you build, the impact you make, or the role you're targeting. Keep this concise and client-focused.</p>
+
+          <p style="margin-top:1rem">
+            <a href="#projects">View projects</a> • <a href="#contact">Get in touch</a>
+          </p>
+        </div>
+
+        <aside class="card" aria-labelledby="profile-heading">
+          <h3 id="profile-heading">Quick info</h3>
+          <p style="margin:.25rem 0;color:var(--muted)">Location: Nairobi, Kenya</p>
+          <p style="margin:.25rem 0;color:var(--muted)">Email: <a href="mailto:you@example.com">you@example.com</a></p>
+          <p style="margin:.25rem 0;color:var(--muted)">Available for: Freelance, Contract, Full-time</p>
+        </aside>
+      </section>
+
+      <!-- ABOUT -->
+      <section id="about" class="card" aria-labelledby="about-heading">
+        <h2 id="about-heading">About me</h2>
+        <p>I am a pharmacist and software enthusiast who loves building thoughtful digital experiences. Write a short paragraph about your background, approach to work, and what you enjoy doing.</p>
+      </section>
+
+      <!-- PROJECTS -->
+      <section id="projects" aria-labelledby="projects-heading">
+        <h2 id="projects-heading">Selected projects</h2>
+        <div class="projects">
+          <article class="project" aria-labelledby="p1-title">
+            <h3 id="p1-title">Project Title One</h3>
+            <p class="muted">Short tagline or role — e.g., UI/UX, frontend</p>
+            <p>1–2 sentence description. Link to repo or live site.</p>
+          </article>
+
+          <article class="project" aria-labelledby="p2-title">
+            <h3 id="p2-title">Project Title Two</h3>
+            <p class="muted">Short tagline or role</p>
+            <p>1–2 sentence description. Link to repo or live site.</p>
+          </article>
+
+          <!-- add more project articles as needed -->
+        </div>
+      </section>
+
+      <!-- SKILLS -->
+      <section id="skills" class="card" aria-labelledby="skills-heading">
+        <h2 id="skills-heading">Skills</h2>
+        <div class="skills">
+          <ul>
+            <li>HTML &amp; Semantic Markup</li>
+            <li>CSS &amp; Responsive Design</li>
+            <li>JavaScript</li>
+            <li>Adobe/Figma</li>
+            <li>Clinical knowledge</li>
+          </ul>
+        </div>
+      </section>
+
+      <!-- TESTIMONIALS (optional) -->
+      <section id="testimonials" class="card" aria-labelledby="testimonials-heading">
+        <h2 id="testimonials-heading">Testimonials</h2>
+        <blockquote>
+          <p>"Short testimonial praising your work or professionalism."</p>
+          <cite>— Name, Role</cite>
+        </blockquote>
+      </section>
+
+      <!-- CONTACT -->
+      <section id="contact" class="card" aria-labelledby="contact-heading">
+        <h2 id="contact-heading">Contact</h2>
+        <p>If you'd like to work together, email me at <a href="mailto:you@example.com">you@example.com</a> or fill out the form below.</p>
+
+        <!-- basic accessible contact form (no backend) -->
+        <form action="#" method="post" aria-label="Contact form" onsubmit="alert('This form is a demo — wire up a backend to submit.');return false;">
+          <label for="name">Name</label>
+          <input id="name" name="name" type="text" required style="width:100%;padding:.6rem;margin:.3rem 0;border-radius:8px;border:1px solid #e6e9ef">
+
+          <label for="email">Email</label>
+          <input id="email" name="email" type="email" required style="width:100%;padding:.6rem;margin:.3rem 0;border-radius:8px;border:1px solid #e6e9ef">
+
+          <label for="message">Message</label>
+          <textarea id="message" name="message" rows="4" required style="width:100%;padding:.6rem;margin:.3rem 0;border-radius:8px;border:1px solid #e6e9ef"></textarea>
+
+          <button type="submit" style="padding:.6rem 1rem;border-radius:8px;border:0;background:var(--accent);color:white;font-weight:600">Send message</button>
+        </form>
+
+      </section>
+
+    </main>
+
+    <footer role="contentinfo">
+      <p>© <span id="year">2025</span> Your Name — Built with ♥</p>
+    </footer>
+  </div>
+
+  <script>
+    // small niceties: update year and smooth scroll
+    document.getElementById('year').textContent = new Date().getFullYear();
+    document.querySelectorAll('a[href^="#"]').forEach(a=>{
+      a.addEventListener('click', (e)=>{
+        const id = a.getAttribute('href').slice(1);
+        const el = document.getElementById(id);
+        if(el){ e.preventDefault(); el.scrollIntoView({behavior:'smooth',block:'start'}); }
+      });
+    });
+  </script>
+</body>
+</html>

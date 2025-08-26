@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<head>
+    <meta charset="UTF=8">
+    <meta name="viewport", content= "width=device-width, initial scale =1.0">
+    <title>Random things</title>
+
+    <!-- favicon     -->
+    <link rel="icon" type="image/png" href="https://i.pinimg.com/736x/c2/a8/fe/c2a8feeb51c9077e0eb8fe92ab93e4af.jpg">
+</head>
+<body>
+    <h1>LISTS</h1>
+    <section>
+       <!-- ordered list -->
+        <h2> list 1 </h2>
+        <ol type="1">
+            <li> type 1 </li>  
+            <li> type 2 </li>
+            <li> type 3 </li>
+        </ol>
+        <!-- unordered list -->
+         <h2> list 2 </h2>
+         <ul type="disc">
+            <li> milk </li>
+            <li> eggs </li>
+            <li> cabbage </li>
+         </ul>
+        <!-- definition list -->
+         <h2> list 3 </h2>
+         <dl>
+            <dt>Prayer</dt>
+            <dd> Communiction with God </dd>
+            <dt>Faith </dt>
+            <dd> Believe in things not seen </dd>
+         </dl>
+         <!-- nested list -->
+        <h2>list 4</h2>
+        <ul>
+            <li>Fruits
+                <ul>
+                    <li> Apple </li>
+                    <li> Banana </li>
+                    <li> Pear </li>
+                </ul>
+            <li>Vegetables
+                <ul>
+                    <li>Kales</li>
+                    <li> Cabbage </li>
+                    <li> Sukuma </li>
+                </ul>
+            </li>
+                
+            </li>
+                
+        </ul>
+    </section>
+    <!-- media -->
+     <section>
+        <img src="https://i.pinimg.com/736x/aa/59/71/aa5971fb4d35f02db0affa2f6998e3e4.jpg" alt="Cabbage">
+        <img src="C:\Users\hp\Pictures\2021-06\6a99b99474ee4549321cab7a9025f25e.jpg" alt="Big c" width="332" hieght="399">
+        <br>
+        <a href="https://www.pinterest.com/pin/290622982224288500/">
+           <img scr="https://www.pinterest.com/pin/290622982224288500/" alt="click to see the kales" width="200">
+        </a>
+        <br>
+        <audio controls>
+            <source src="C:\Users\hp\Music\1. tiny victories.mp3" type="audio/mpeg">
+            your browser does not support the audio element
+        </audio>
+        <br>
+        <video controls width="720" hieght="402" poster="">
+            <source src="C:\Users\hp\Downloads\Telegram Desktop\20250118_171254.mp4" type="video/mp4">
+            your browser does not support the audio element
+        </video>
+        
+        <br>
+     </section>
+     <!-- table -->
+     <table border="1">
+        <caption>Employee data</caption>
+        <thead>
+            <tr>
+                <th>Name</th>
+                <th>Age</th>
+                <th>Country</th>
+                <th>comment</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>John</td>
+                <td >23</td>
+                <td>Kenya</td>
+                <td colspan="2" >ok</td>
+            </tr>
+            <tr>
+                <td>Carlin</td>
+                <td>10</td>
+                <td>Kenya</td>
+                <td colspan="2" >ok</td>
+            </tr>
+            <tr>
+                <td rowspan="2">total</td>
+                <td colspan="2">ok</td>
+            </tr>
+            <tr>
+                <td> QUERIES </td>
+            </tr>
+        </tbody>
+     </table>
+     <br>
+     <Form aria-label="signup form">
+        <h2> Sign up form</h2>
+        <input type="text" name="username" placeholder="enter your name" required> <br>
+        <textarea name="comments" rows="4" cols="50" placeholder="write your comment here"></textarea><br>
+        <label for="country" >Country:</label>
+        <Select id="country" name="country" required>
+            <option value="">Select your country</option>
+            <option value="us">United States</option>
+            <option value="uk">United Kingdom</option>
+        </Select> <br><br>
+        <label for="email">Email:</label>
+        <input type="email" id="email" name="email" required=""> <br><br>
+        <label for="Address">Address</label>
+        <input type="text" name="zip" pattern="[0-9]{5}" title="Enter a 5-digit zip code" placeholder=" user@mail.com"><br><br>
+        <label for="Password">Password</label>
+        <input type="Password" name="Password" minlength="8" maxlenght="20" placeholder="Strong password"><br><br>
+        <button type="submit">submit</button>
+     </Form> <br><br>
+     <fieldset>
+        <legend>Personal Information</legend>
+        <label for="fname">First name:</label>
+        <input type="text" id="fname" name="fname">
+     </fieldset>
+</body>

@@ -1,0 +1,24 @@
+indexes; 
+
+saves times
+deliver personalised and uptodate info to users
+faster retrieval
+
+data management;
+
+global priviledge; every section
+database priviledge; only that database
+table priviledge; only that table
+
+
+ mysql roles;
+
+ assign roles using mysql
+
+ grant statement;
+
+ gives you permission
+
+ revoke statement;
+ 
+ remove permission

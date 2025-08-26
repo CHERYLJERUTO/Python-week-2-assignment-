@@ -1,0 +1,18 @@
+using css
+
+in-line css
+internal css
+external css
+
+selectors
+
+1. Element selectors
+2. ID selector
+3. UNIVERSAL selector
+3. Class selector
+
+css box model
+1. content
+2. padding
+3. border
+5. margin
